@@ -16,5 +16,6 @@
 - **Tools & Environments:** Git, GitHub, Linux (Ubuntu/WSL2), Bash
 
 #### Connect
-- **LinkedIn:** [linkedin.com/in/ilayda-akkas](https://www.linkedin.com/in/ilayda-akkas)
+- **LinkedIn:** www.linkedin.com/in/ilayda-akkas
+
 - **Email:** akkasilayda24@gmail.com
