@@ -12,7 +12,7 @@
 - **Languages:** Python, SQL, C#
 - **Vision & Image Processing:** OpenCV, YOLO, NumPy
 - **Robotics & Embedded Comms:** ROS 2 (Jazzy), Gazebo (Harmonic), UART (Raspberry Pi 5 / Arduino Uno)
-- **Web, Data & Databases:** Flask, SQLite, Pandas, Matplotlib
+- **Web, Data & Databases:** Flask, SQLite
 - **Tools & Environments:** Git, GitHub, Linux (Ubuntu/WSL2), Bash
 
 #### Connect
